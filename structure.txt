@@ -1,0 +1,17 @@
+imassage v2/
+├── assets/
+│   ├── conversation.json      # Your conversation script (JSON array)
+│   ├── background.mp4         # Satisfying background video (you provide)
+│   └── pop.mp3                # Message pop sound effect (you provide)
+├── src/
+│   ├── template.html          # Jinja2 HTML template for the chat UI
+│   ├── styles.css             # Pixel-perfect iOS iMessage CSS
+│   └── main.py                # Pipeline: Template → Frames → Video
+├── output/
+│   ├── frames/                # Transparent PNGs (auto-generated)
+│   │   ├── step_0.png
+│   │   ├── step_1.png
+│   │   └── ...
+│   └── output.mp4             # Final rendered video
+├── requirements.txt
+└── structure.txt

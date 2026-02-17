@@ -1,0 +1,46 @@
+[
+    {
+        "type": "received",
+        "text": "Hey, are you coming tonight?"
+    },
+    {
+        "type": "sent",
+        "text": "Can't tonight, too much homework 😔"
+    },
+    {
+        "type": "received",
+        "text": "Come on it'll be fun"
+    },
+    {
+        "type": "received",
+        "text": "Everyone's gonna be there"
+    },
+    {
+        "type": "sent",
+        "text": "Who's everyone?"
+    },
+    {
+        "type": "received",
+        "text": "Jake, Sarah, Mike, literally the whole group"
+    },
+    {
+        "type": "sent",
+        "text": "Ugh fine you convinced me"
+    },
+    {
+        "type": "sent",
+        "text": "But if I fail my exam tomorrow it's your fault"
+    },
+    {
+        "type": "received",
+        "text": "LETS GOOO 🎉🎉🎉"
+    },
+    {
+        "type": "sent",
+        "text": "Pick me up at 8?"
+    },
+    {
+        "type": "received",
+        "text": "Already on my way 😂"
+    }
+]
